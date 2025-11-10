@@ -1,0 +1,4 @@
+==========
+Args:Namespace(dataset='regdb', lr=0.1, optim='sgd', arch='resnet50', resume='', test_only=False, model_path='save_model/', save_epoch=20, log_path='log/', vis_log_path='log/vis_log/', workers=4, img_w=144, img_h=288, batch_size=8, test_batch=64, method='agw', margin=0.3, num_pos=4, trial=1, seed=0, gpu='0', mode='all')
+==========
+==> Loading data..
